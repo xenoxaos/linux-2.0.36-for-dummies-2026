@@ -2,6 +2,8 @@
 
 This guide covers building the patched Linux 2.0.36 source tree on modern x86-64 Arch Linux, booting a minimal userspace that prints a message, and booting an installed Red Hat Linux 5.2 root filesystem in QEMU.
 
+[![Linux 2.0.36 Boot Demo](https://img.youtube.com/vi/tOvug--WhGA/0.jpg)](https://youtu.be/tOvug--WhGA)
+
 The clean-checkout build was tested with GCC 16.2.1 and GNU binutils 2.47. The target is 32-bit x86, not x86-64. The compatibility patches and compiler/linker wrappers are already included in the patched repository. These instructions do not apply directly to an unmodified 1998 kernel tarball.
 
 ## 1. Install host dependencies
