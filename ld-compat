@@ -1,0 +1,15 @@
+#!/bin/bash
+
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+
+previous=""
+
+for arg in "$@"; do
+    if [[ "$previous" == "-e" && "$arg" == "stext" ]]; then
+        exec ld -m elf_i386 \
+            -T "$ROOT/arch/i386/vmlinux.lds" "$@"
+    fi
+    previous="$arg"
+done
+
+exec ld -m elf_i386 "$@"

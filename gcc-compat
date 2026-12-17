@@ -1,0 +1,31 @@
+#!/bin/bash
+
+exec gcc \
+    -m32 -march=i386 \
+    -std=gnu89 \
+    -fgnu89-inline \
+    -fcommon \
+    -fno-pie \
+    -fno-pic \
+    -fno-stack-protector \
+    -fno-strict-aliasing \
+    -fno-strict-overflow \
+    -fno-delete-null-pointer-checks \
+    -fno-asynchronous-unwind-tables \
+    -fno-unwind-tables \
+    -fno-toplevel-reorder \
+    -fcf-protection=none \
+    -fno-builtin -Dabs=__builtin_abs \
+    -mno-sse \
+    -mno-sse2 \
+    -mno-mmx \
+    -msoft-float \
+    -mpreferred-stack-boundary=2 \
+    -Wno-error \
+    -Werror=sequence-point \
+    -Wno-error=implicit-function-declaration \
+    -Wno-error=implicit-int \
+    -Wno-error=incompatible-pointer-types \
+    -Wno-error=int-conversion \
+    -Wno-error=return-type \
+    "$@"

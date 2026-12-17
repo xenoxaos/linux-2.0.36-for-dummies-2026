@@ -1,0 +1,89 @@
+# Compiled objects and archives
+*.o
+*.a
+*.so
+*.ko
+
+# Dependency files
+.depend
+.hdepend
+
+# Editor and patch backups
+*~
+*.swp
+*.swo
+*.orig
+*.rej
+*.pre-*
+
+# Kernel configuration and build metadata
+/.config
+/.config.old
+/.version
+/.tmp.conf.*
+/System.map
+/vmlinux
+
+# Generated headers and architecture symlink
+/include/asm
+/include/linux/autoconf.h
+/include/linux/version.h
+/include/linux/compile.h
+/include/linux/modules/*.ver
+
+# Generated i386 boot files
+/arch/i386/boot/bzImage
+/arch/i386/boot/zImage
+/arch/i386/boot/bbootsect
+/arch/i386/boot/bootsect
+/arch/i386/boot/bbootsect.s
+/arch/i386/boot/setup
+/arch/i386/boot/setup.s
+/arch/i386/boot/tools/build
+/arch/i386/boot/tools/bbuild
+/arch/i386/boot/compressed/vmlinux
+/arch/i386/boot/compressed/bvmlinux
+/arch/i386/boot/compressed/bvmlinux.out
+/arch/i386/boot/compressed/piggy.gz
+
+# Compiled host utilities
+/scripts/mkdep
+/scripts/mkdep.debug
+/scripts/tkparse
+/scripts/lxdialog/lxdialog
+
+# Generated sound configuration
+/drivers/sound/.defines
+
+# Debugging and build logs
+*.log
+*.trace
+*.dump
+core
+core.[0-9]*
+
+# Virtual machine media
+*.img
+*.img.*
+*.iso
+*.qcow2
+*.qcow2.*
+
+# Temporary test userspace
+/test-root/
+/test-init
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+
+# Additional generated files
+/drivers/char/conmakehash
+/drivers/char/uni_hash.tbl
+/drivers/sound/configure
+/drivers/sound/local.h
+/arch/i386/boot/bootsect.s
+/arch/i386/boot/compressed/piggyback
+/arch/i386/boot/compressed/xtract
+/arch/i386/kernel/hexify
